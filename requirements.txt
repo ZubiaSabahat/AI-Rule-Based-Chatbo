@@ -1,0 +1,8 @@
+# No external dependencies required.
+# This project uses only Python's standard library:
+#   - time
+#   - random
+#   - sys
+#   - datetime
+#
+# Python version required: 3.8+
